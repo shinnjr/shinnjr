@@ -12,7 +12,7 @@ Building machine-readable public record indexes, MCP lockfile security gates, an
 
 | Repository | Purpose | Install / Verify |
 | --- | --- | --- |
-| [`shinnjr/mcpwhitelist`](https://github.com/shinnjr/mcpwhitelist) | CLI & GitHub Action to pin `mcp.json` SHA-512 hashes and verify install hooks | `npx @shinnjr/mcpwhitelist --help` |
+| [`shinnjr/mcpwhitelist`](https://github.com/shinnjr/mcpwhitelist) | MCP server & CLI to pin `mcp-lock.json` SHA-512 hashes and verify install hooks | `curl -fsSL https://mcpwhitelist.com/cli.mjs \| node - --help` |
 | [`shinnjr/liveagentdata-mcp`](https://github.com/shinnjr/liveagentdata-mcp) | Open-source MCP server connector for LiveAgentData & LiveEndpoints | `node bin/liveagentdata-mcp.mjs --discover` |
 | [`shinnjr/public-record-benchmarks`](https://github.com/shinnjr/public-record-benchmarks) | Reproducible DuckDB & HTTP benchmarks across US public-record feeds | `python3 scripts/bench.py` |
 
