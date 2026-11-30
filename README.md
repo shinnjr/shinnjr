@@ -1,23 +1,23 @@
-# James Shinn — Real-Time Public Data Infrastructure & Agent Verification
+# Hi, I'm James Shinn
 
-Building machine-readable public record indexes, MCP lockfile security gates, and pay-per-call telemetry feeds across Cloudflare Workers and D1:
+I build practical, plain-English AI workflows and open-source toolkits for **independent small businesses, local trades, and nonprofits**—focused on skills transfer so owners and staff run their own ChatGPT Business tools independently on Day 2.
 
-- **[LiveAgentData](https://liveagentdata.com)** & **[LiveEndpoints](https://liveendpoints.com)** — Unified Model Context Protocol (MCP) gateway and pay-per-call telemetry across 10 vertical public-record domains.
-- **[MCPWhitelist](https://mcpwhitelist.com)** & **[AgentWhitelist](https://agentwhitelist.com)** — SHA-512 lockfile verification, `postinstall` script scanning, SLSA provenance checks, and SOC 2 evidence exports for MCP tool servers.
-- **[WashFilter](https://washfilter.com)** — Forensic wash-ring and independent cryptographic validation checks across public agent registries.
-- **[OffMarketSaaS](https://offmarketsaas.com)** — Verified dormant software registry (101,000+ indexed plugins, packages, and browser extensions) and `/v1/feed/abandonware` dependency telemetry.
-- **[TinkerMCP Studio](https://tinkermcp.com)** — Multi-feed event telemetry mixer and 140+ OpenAPI 3.1 / RapidAPI / Apify syndication bundles.
+## Free Small-Business Toolkits (MIT)
 
-## Open-Source Repositories
+| Toolkit | Problem It Solves | Built For |
+| :--- | :--- | :--- |
+| [**smb-receipt-bookkeeper**](https://github.com/shinnjr/smb-receipt-bookkeeper) | Cuts weekly receipt sorting from hours to 15 minutes with automatic card redaction & duplicate flags | Shops, restaurants, contractors, nonprofits |
+| [**local-trades-quote-kit**](https://github.com/shinnjr/local-trades-quote-kit) | Turns truck-cab site notes into same-day true-margin estimates & 48h follow-ups | HVAC, plumbing, electrical, cleaning, landscaping |
+| [**mainstreet-ai-workshop-kit**](https://github.com/shinnjr/mainstreet-ai-workshop-kit) | Complete 60-min hands-on community workshop deck + printable Red/Yellow/Green AI Safety Card | Local Chambers, libraries, Main Street groups |
 
-| Repository | Purpose | Install / Verify |
-| --- | --- | --- |
-| [`shinnjr/mcpwhitelist`](https://github.com/shinnjr/mcpwhitelist) | MCP server & CLI to pin `mcp-lock.json` SHA-512 hashes and verify install hooks | `npx --yes github:shinnjr/mcpwhitelist --help` |
-| [`shinnjr/liveagentdata-mcp`](https://github.com/shinnjr/liveagentdata-mcp) | Open-source MCP server connector for LiveAgentData & LiveEndpoints | `npx --yes github:shinnjr/liveagentdata-mcp --discover --query edgar` |
-| [`shinnjr/public-record-benchmarks`](https://github.com/shinnjr/public-record-benchmarks) | Reproducible DuckDB & HTTP benchmarks across US public-record feeds | `python3 scripts/bench.py` |
+## How I Build
 
-## Connect & Verify
+- **Plain English over jargon:** If a busy owner can't run it in 2 minutes a day, it's too complicated.
+- **Privacy & human check first:** AI drafts; the owner decides. Never paste credit card numbers, SSNs, or raw private records.
+- **Zero lock-in:** Lightweight ChatGPT Business Projects + boring, zero-dependency open-source scripts anyone can read.
 
-- Hub: https://liveagentdata.com
-- Security & Lockfiles: https://mcpwhitelist.com
-- YouTube: https://www.youtube.com/@jamesshinn
+## Links
+
+- Website & Live Interactive Demos: [jamesshinn.com](https://jamesshinn.com)
+- Printable 1-Page AI Safety Card: [jamesshinn.com/safety-card](https://jamesshinn.com/safety-card)
+- Contact: `james@jamesshinn.com`
