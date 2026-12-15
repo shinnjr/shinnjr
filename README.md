@@ -17,6 +17,7 @@ I build free, plain-English AI workflows, 100%-offline browser tools, and 60-min
 | [**smb-receipt-bookkeeper**](https://github.com/shinnjr/smb-receipt-bookkeeper) | Cuts weekly receipt & bank CSV prep to 15 min with card redaction, refund separation & QuickBooks export | Shops, restaurants, contractors, nonprofits |
 | [**local-trades-quote-kit**](https://github.com/shinnjr/local-trades-quote-kit) | Turns truck-cab site notes into same-day true-margin estimates & 48h follow-ups | HVAC, plumbing, electrical, cleaning, landscaping |
 | [**mainstreet-ai-workshop-kit**](https://github.com/shinnjr/mainstreet-ai-workshop-kit) | Complete 60-min hands-on community workshop deck + printable Red/Yellow/Green AI Safety Card | Local Chambers, libraries, Main Street groups |
+| [**muse-mode**](https://github.com/shinnjr/muse-mode) | Priority-queued macOS desktop AI bridge with hard kill switch, idle protection, caller tracking, and atomic receipts | Solo builders, AI tool authors |
 
 ## How I Build
 
