@@ -6,14 +6,20 @@ Live portfolio and free browser tools: **[jamesshinn.com](https://jamesshinn.com
 
 ---
 
-## Source-Available Engineering Systems (11 Live · All Rights Reserved)
+## Source-Available Engineering Systems (17 Live · All Rights Reserved)
 
-All repositories below are published as **Source-Available (View-Only, All Rights Reserved)** for inspection and architectural review. Contact via [jamesshinn.com](https://jamesshinn.com) for commercial licensing.
+All 17 repositories below are published as **Source-Available (View-Only, All Rights Reserved)** for personal evaluation and architectural inspection. Contact via [jamesshinn.com](https://jamesshinn.com) for commercial licensing.
 
 | System | Stack | What It Does |
 | :--- | :--- | :--- |
 | **[oracle-coolify-kit](https://github.com/shinnjr/oracle-coolify-kit)** | Bash · Python · SQLite | Always Free ARM64 Oracle Cloud + Coolify multi-app bootstrap, WAL-safe SQLite backups, data sync, and cutover checks |
+| **[edge-tollbooth](https://github.com/shinnjr/edge-tollbooth)** | JavaScript · Web Crypto | Zero-dependency HTTP 402 AI crawler tollbooth, signed x402/pass token verifier, Worker platform core, and WCAG AA UI kit |
 | **[map-video-factory](https://github.com/shinnjr/map-video-factory)** | Python · MapLibre · Playwright | 9:16 vertical broadcast HUD video factory with zero-repeat SQLite ledger, copy linter, and kinetic WordBoundary captions |
+| **[foia-records-engine](https://github.com/shinnjr/foia-records-engine)** | Python stdlib · SQLite | 50-state + DC statutory open-records drafter, RFC 7505 Null-MX clerk verifier, quoted-thread classifier, and DOCX/CSV parser |
+| **[parquet-data-studio](https://github.com/shinnjr/parquet-data-studio)** | Node.js 22+ · DuckDB · SQLite | Domain-agnostic visual data workbench with SQLite workspaces, aggregation queries, and SSRF-safe webhook alerts |
+| **[public-telemetry-engine](https://github.com/shinnjr/public-telemetry-engine)** | Python | Country-agnostic public telemetry collector registry, SHA-256 compressed archiving, PII firewall, and Socrata/OpenFEMA/BIS adapters |
+| **[solo-founder-skills](https://github.com/shinnjr/solo-founder-skills)** | Python · Markdown | Seven operational AI coding-agent skill playbooks with frontmatter validator and installer CLI |
+| **[sqlite-ops-kit](https://github.com/shinnjr/sqlite-ops-kit)** | Python stdlib · SQLite | Multi-site WAL SQLite telemetry rollup, opt-in email compliance firewall, flock ETL timeouts, and idle-yielding LLM shift routing |
 | **[user-sim](https://github.com/shinnjr/user-sim)** | Python · Playwright · Locust | Two-Pass Sealed Expectation Playwright QA engine with 8-trap blind canary, focus group debate, visual audit, and load swarm |
 | **[gpu-gate](https://github.com/shinnjr/gpu-gate)** | Node.js 20+ · Python | Single-lane HTTP priority gatekeeper for Apple Silicon and local OpenAI-compatible LLM servers with P0 preemption and idle fill |
 | **[muse-mode](https://github.com/shinnjr/muse-mode)** | Python stdlib · Swift | Priority-queued macOS desktop AI bridge built across 800+ runs with kill switch, 60s idle guard, caller tracking, and receipts ([deep dive](https://jamesshinn.com/muse-mode)) |
