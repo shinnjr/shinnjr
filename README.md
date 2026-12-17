@@ -40,3 +40,15 @@ All 17 repositories below are published as **Source-Available (View-Only, All Ri
 | **[local-trades-quote-kit](https://github.com/shinnjr/local-trades-quote-kit)** | Web · Templates | True gross-margin job calculator and 3-tier quote templates for service contractors (MIT) |
 | **[mainstreet-ai-workshop-kit](https://github.com/shinnjr/mainstreet-ai-workshop-kit)** | Workshop · Docs | 60-minute jargon-free community workshop deck, starter workflows, and printable AI Safety Card (MIT) |
 | **[altdatafeeds-mcp](https://github.com/shinnjr/altdatafeeds-mcp)** | TypeScript · MCP | Streamable HTTP & stdio Model Context Protocol client connecting AI agents to live public-record feeds (MIT) |
+---
+
+## Live 2026 Public-Record Platforms & Open Benchmarks
+
+| Platform | Focus | Open Benchmarks & Docs |
+| :--- | :--- | :--- |
+| **[Kopek Tides](https://kopektides.com)** | Sovereign point-in-time data lake (2.34B+ SHA-256 public records, 38,306 paired prediction market contracts) | [2026 Stats](https://kopektides.com/stats) · [FAQ](https://kopektides.com/faq) · [Datasets](https://kopektides.com/datasets) |
+| **[AltDataFeeds](https://altdatafeeds.com)** | Self-serve alternative data mall (96 live stores, 877 datasets, 16 hosted MCP tools) | [2026 Stats](https://altdatafeeds.com/stats) · [FAQ](https://altdatafeeds.com/faq) · [Hosted MCP](https://altdatafeeds.com/mcp) |
+| **[Shinn's List](https://shinnslist.com)** | Off-market US property intelligence (2,255 counties, 126.94M+ parcels, RentCap Atlas, 93 maps) | [2026 Stats](https://shinnslist.com/stats) · [FAQ](https://shinnslist.com/faq) · [RentCap Map](https://shinnslist.com/rentcapmap) |
+| **[Shinn Gov](https://livepoliticaldata.com)** | US municipal pre-news intelligence (91,938 local governments, 252,486 monitors, 1.31M+ civic events) | [2026 Stats](https://livepoliticaldata.com/stats) · [FAQ](https://livepoliticaldata.com/faq) · [Contracts](https://livepoliticaldata.com/contracts) |
+| **[Shinn Company](https://shinncompany.com)** | Independent public research studio, 7 free live radars, and network sponsorships | [2026 Stats](https://shinncompany.com/stats) · [FAQ](https://shinncompany.com/faq) · [Research Lab](https://shinncompany.com/lab) |
+| **[James Shinn](https://jamesshinn.com)** | Founder portfolio, 14 offline browser tools, RollPress Mac app, and SMB AI workshops | [FAQ](https://jamesshinn.com/faq) · [Free Tools](https://jamesshinn.com/tools) · [RollPress](https://jamesshinn.com/rollpress) |
