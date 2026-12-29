@@ -42,13 +42,28 @@ All 17 repositories below are published as **Source-Available (View-Only, All Ri
 | **[altdatafeeds-mcp](https://github.com/shinnjr/altdatafeeds-mcp)** | TypeScript · MCP | Streamable HTTP & stdio Model Context Protocol client connecting AI agents to live public-record feeds (MIT) |
 ---
 
+## US Real Estate Open Data & AI Agent Ecosystem (`shinnslist.`)
+
+Zero-key, MIT / CC-BY 4.0 tools and aggregate datasets backed by 142.9M US parcels, 2,904 counties, and 616 niche property maps ([shinnslist.com/mcp](https://shinnslist.com/mcp) · [shinnslist.com/find](https://shinnslist.com/find)).
+
+| Repository | Type | What It Does |
+| :--- | :--- | :--- |
+| **[shinnslist-mcp](https://github.com/shinnjr/shinnslist-mcp)** | MIT · `npx` / Python MCP | Zero-dependency stdio-to-HTTP MCP bridge and configs for 22 live US real estate intelligence tools |
+| **[real-estate-agent-skills](https://github.com/shinnjr/real-estate-agent-skills)** | MIT · `skills.sh` | 6 zero-key AI agent skills (`SKILL.md`) for Claude Code, Cursor, Codex, and Antigravity |
+| **[shinnslist-open-data](https://github.com/shinnjr/shinnslist-open-data)** | CC-BY 4.0 · CSV | 9 core county/ZIP reference CSVs plus 25 themed aggregate niche data packs |
+| **[weird-real-estate-finder](https://github.com/shinnjr/weird-real-estate-finder)** | MIT · CLI / JS | Search 616 niche property maps (gems, trout rivers, climbing crags, churches, hot springs, airstrips) |
+| **[us-rent-control-checker](https://github.com/shinnjr/us-rent-control-checker)** | MIT · CLI / JS | Check statutory US rent-increase caps, notice windows, and exemptions across 420 global cities |
+| **[parcel-xray](https://github.com/shinnjr/parcel-xray)** | MIT · CLI / JS | One-command county and ZIP X-ray for zoning, ADU rules, grid strain, water moratoriums, and distress |
+
+---
+
 ## Live 2026 Public-Record Platforms & Open Benchmarks
 
 | Platform | Focus | Open Benchmarks & Docs |
 | :--- | :--- | :--- |
 | **[Kopek Tides](https://kopektides.com)** | Sovereign point-in-time data lake (2.34B+ SHA-256 public records, 38,306 paired prediction market contracts) | [2026 Stats](https://kopektides.com/stats) · [FAQ](https://kopektides.com/faq) · [Datasets](https://kopektides.com/datasets) |
 | **[AltDataFeeds](https://altdatafeeds.com)** | Self-serve alternative data mall (96 live stores, 877 datasets, 16 hosted MCP tools) | [2026 Stats](https://altdatafeeds.com/stats) · [FAQ](https://altdatafeeds.com/faq) · [Hosted MCP](https://altdatafeeds.com/mcp) |
-| **[Shinn's List](https://shinnslist.com)** | Off-market US property intelligence (2,255 counties, 126.94M+ parcels, RentCap Atlas, 93 maps) | [2026 Stats](https://shinnslist.com/stats) · [FAQ](https://shinnslist.com/faq) · [RentCap Map](https://shinnslist.com/rentcapmap) |
+| **[shinnslist.](https://shinnslist.com)** | Off-market US property intelligence (2,904 counties, 142.9M parcels, 616 niche maps, RentCap Atlas, 22 MCP tools) | [2026 Stats](https://shinnslist.com/stats) · [All 616 Niches](https://shinnslist.com/find) · [Hosted MCP](https://shinnslist.com/mcp) |
 | **[Shinn Gov](https://livepoliticaldata.com)** | US municipal pre-news intelligence (91,938 local governments, 252,486 monitors, 1.31M+ civic events) | [2026 Stats](https://livepoliticaldata.com/stats) · [FAQ](https://livepoliticaldata.com/faq) · [Contracts](https://livepoliticaldata.com/contracts) |
 | **[Shinn Company](https://shinncompany.com)** | Independent public research studio, 7 free live radars, and network sponsorships | [2026 Stats](https://shinncompany.com/stats) · [FAQ](https://shinncompany.com/faq) · [Research Lab](https://shinncompany.com/lab) |
 | **[James Shinn](https://jamesshinn.com)** | Founder portfolio, 14 offline browser tools, RollPress Mac app, and SMB AI workshops | [FAQ](https://jamesshinn.com/faq) · [Free Tools](https://jamesshinn.com/tools) · [RollPress](https://jamesshinn.com/rollpress) |
